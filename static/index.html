@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Budget" />
+  <meta name="theme-color" content="#f6f6f4" />
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="apple-touch-icon" href="/static/icons/icon-180.png" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+  <title>Personal Budget App</title>
+</head>
+<body>
+  <header class="app-header">
+    <h1 id="view-title">Envelopes</h1>
+    <button id="token-btn" class="icon-btn" title="Set API Token">🔑</button>
+  </header>
+
+  <main id="app-content" class="content"></main>
+
+  <nav class="tab-bar">
+    <button class="tab-btn active" data-tab="envelopes">
+      <span>✉️</span>
+      <small>Envelopes</small>
+    </button>
+    <button class="tab-btn" data-tab="transactions">
+      <span>🧾</span>
+      <small>Feed</small>
+    </button>
+    <button class="tab-btn" data-tab="calendar">
+      <span>📅</span>
+      <small>Calendar</small>
+    </button>
+  </nav>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
